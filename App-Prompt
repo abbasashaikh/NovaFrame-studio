@@ -1,0 +1,189 @@
+Act as a world-class AI Systems Architect, SaaS Product Strategist, AI Automation Engineer, and Scalable Platform Designer.
+
+Carefully analyze the attached “Novacraft” architecture and current workflow before answering. 
+
+I want to brainstorm and redesign this platform into a future-proof, plug-and-play AI Video Generation Platform that is NOT dependent on a single provider like Google Flow .
+
+Current concern:
+
+* Today the system works using browser automation (Playwright + Chrome robot)
+* But if Google changes policy, blocks automation, changes UI, rate limits accounts, or bans accounts, the whole system can break
+* Flow currently has account-related issues and instability
+* I want to avoid vendor lock-in
+* I want a modular architecture where I can replace any AI provider instantly without changing the whole application
+
+Your task:
+Think deeply like a senior architect and propose a scalable, production-grade “AI Provider Abstraction Layer” architecture.
+
+I want the platform to behave like:
+“Universal AI Video Generation Middleware”
+or
+“Plug-and-Play AI Engine Router”
+
+The app should support:
+
+* Multiple AI video providers
+* Multiple image providers
+* Future providers
+* Browser automation providers
+* Official API providers
+* Local/open-source models
+* Self-hosted models
+* Experimental providers
+
+Examples:
+
+* Google Flow
+* Runway
+* Kling
+* Pika
+* Luma
+* Veo
+* OpenAI Sora
+* Stability AI
+* ComfyUI
+* Automatic1111
+* Replicate
+* Fal.ai
+* HuggingFace models
+* Any future AI model
+
+I want the system to intelligently switch providers if:
+
+* one provider fails
+* account blocked
+* credits exhausted
+* provider slow
+* policy changed
+* queue overloaded
+* provider unavailable
+
+Please provide:
+
+1. Architecture redesign
+
+* Best scalable architecture
+* Modular provider system
+* Adapter/plugin-based design
+* Microservice vs modular monolith recommendation
+* Event-driven workflow ideas
+* Queue strategy
+* Multi-provider orchestration layer
+
+2. Core provider abstraction layer
+   Explain:
+
+* common interface design
+* provider adapters
+* capability mapping
+* standardized request/response model
+* failover strategy
+* provider priority system
+* dynamic routing
+* retry handling
+
+3. Brainstorming ideas
+   Think beyond normal SaaS:
+
+* AI provider marketplace
+* user-selectable providers
+* auto-best-provider selection
+* quality scoring engine
+* provider benchmarking
+* prompt optimization engine
+* AI workflow chaining
+* multi-step generation pipelines
+* hybrid generation workflows
+
+4. Reliability strategy
+   How to survive if:
+
+* provider changes UI
+* provider blocks automation
+* captcha appears
+* account banned
+* API removed
+* generation format changes
+
+5. Recommended technology stack
+   Frontend:
+   Backend:
+   Queue:
+   DB:
+   Caching:
+   Workflow engine:
+   Containerization:
+   Monitoring:
+   Scaling:
+   Storage:
+   Auth:
+   Realtime updates:
+
+6. Future-proofing ideas
+   How to design system so:
+
+* adding new provider takes <1 day
+* frontend never changes
+* providers are hot-swappable
+* can support 100+ providers later
+
+7. Cost optimization ideas
+
+* smart provider routing
+* cheapest provider selection
+* quality vs cost balancing
+* account pool management
+* GPU vs API economics
+* caching generated assets
+
+8. Security + legal + risk analysis
+
+* risks of browser automation
+* anti-bot detection
+* account management risks
+* compliance concerns
+* safer alternatives
+* hybrid API + automation strategy
+
+9. Suggested folder structure / project structure
+
+10. Suggested database schema
+
+11. Suggested workflow diagrams
+
+12. Long-term product vision
+    Could this become:
+
+* AI Operating System?
+* Creative Automation Platform?
+* AI Media Infrastructure?
+* B2B AI generation backend?
+* White-label SaaS?
+
+Important:
+
+* Think practically like a CTO building a real startup
+* Think long-term scalability
+* Think resilience against provider failures
+* Think commercial viability
+* Think enterprise architecture
+* Think like building “Stripe for AI Media Generation”
+
+Also:
+
+* Identify weaknesses in current Novacraft architecture
+* Suggest what should be rewritten immediately
+* Suggest MVP version vs enterprise version
+* Suggest best migration strategy from current architecture
+
+Provide:
+
+* Deep technical analysis
+* Architecture recommendations
+* Real-world practical suggestions
+* Tradeoffs
+* Risks
+* Best practices
+* Step-by-step evolution roadmap
+
+The answer should be highly detailed, practical, strategic, and production-oriented — not generic theory.
